@@ -1,108 +1,24 @@
 [
  {
-  "name": "Cristal de pleine lune",
+  "name": "Obsidienne de Mourice",
   "vnums": [
-   1030,
-   9131
+   2416
   ],
-  "mot": "cristal de pleine lune",
-  "min": 9994,
-  "moyenne": 10051,
+  "mot": "obsidienne de mourice",
+  "min": 12799,
+  "moyenne": 13429,
   "offres": 30,
-  "quantite": 22679
+  "quantite": 15077
  },
  {
-  "name": "Parchemin protecteur de carte draconique",
+  "name": "Poudre runique loa",
   "vnums": [
-   9287,
-   9465
+   2411
   ],
-  "mot": "protecteur de carte draconique",
-  "min": 725999,
-  "moyenne": 733700,
-  "offres": 28,
-  "quantite": 13865
- },
- {
-  "name": "Parchemin protecteur inférieur pour carte de spécialiste",
-  "vnums": [
-   1363,
-   9463
-  ],
-  "mot": "protecteur inférieur pour carte",
-  "min": 189000,
-  "moyenne": 194798,
-  "offres": 19,
-  "quantite": 3353
- },
- {
-  "name": "Parchemin protecteur inférieur pour carte de spécialiste (premium)",
-  "vnums": [
-   9497,
-   9924
-  ],
-  "mot": "protecteur inférieur pour carte",
-  "min": 129998,
-  "moyenne": 137349,
+  "mot": "poudre runique loa",
+  "min": 3750,
+  "moyenne": 3941,
   "offres": 30,
-  "quantite": 7507
- },
- {
-  "name": "Parchemin protecteur pour carte draconique (premium)",
-  "vnums": [
-   9499,
-   9926
-  ],
-  "mot": "protecteur pour carte draconique",
-  "min": 3898899,
-  "moyenne": 3960977,
-  "offres": 30,
-  "quantite": 2736
- },
- {
-  "name": "Parchemin protecteur supérieur pour carte de spécialiste",
-  "vnums": [
-   1364,
-   9464
-  ],
-  "mot": "protecteur supérieur pour carte",
-  "min": 603794,
-  "moyenne": 614627,
-  "offres": 30,
-  "quantite": 12802
- },
- {
-  "name": "Parchemin protecteur supérieur pour carte de spécialiste (premium)",
-  "vnums": [
-   9498,
-   9925
-  ],
-  "mot": "protecteur supérieur pour carte",
-  "min": 1943330,
-  "moyenne": 1959841,
-  "offres": 25,
-  "quantite": 3968
- },
- {
-  "name": "Pierre précieuse draconique",
-  "vnums": [
-   2630
-  ],
-  "mot": "pierre précieuse draconique",
-  "min": 14394,
-  "moyenne": 17395,
-  "offres": 30,
-  "quantite": 17519
- },
- {
-  "name": "Plume d'ange",
-  "vnums": [
-   2282
-  ],
-  "mot": "plume d'ange",
-  "min": 25697,
-  "moyenne": 25698,
-  "offres": 30,
-  "quantite": 25159
+  "quantite": 19456
  }
 ]

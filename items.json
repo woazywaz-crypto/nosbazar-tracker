@@ -126,6 +126,8 @@
     {"name": "Perle de partenaire", "categorie": "Consommable / autre", "vnums": [286], "freq_h": 24},
     {"name": "Vernis runique", "categorie": "Consommable / autre", "vnums": [9771], "freq_h": 24},
     {"name": "Verrouillage d'effet de fée", "categorie": "Consommable / autre", "vnums": [13252], "freq_h": 24},
-    {"name": "Zephyr Wings", "categorie": "Ailes", "vnums": [5702, 9137], "freq_h": 24}
+    {"name": "Zephyr Wings", "categorie": "Ailes", "vnums": [5702, 9137], "freq_h": 24},
+    {"name": "Obsidienne de Mourice", "categorie": "Matériau", "vnums": [2416], "freq_h": 24},
+    {"name": "Poudre runique loa", "categorie": "Matériau", "vnums": [2411], "freq_h": 24}
   ]
 }
